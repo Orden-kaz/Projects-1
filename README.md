@@ -4,7 +4,7 @@
 **Project Type**: Group Project:Aigerim Sagymbayeva,Jiaerken Aigeremu,Ayazhan Aitzhanova,Nurzhanat Orden
 **Submission Date**: 26 April 2026  
 **Dataset**: 10,000 scraped Steam games (5,196 valid records after cleaning)
-## I took charge of all visualization
+**My role:** visualization
 **Question:**
  What makes a Steam game popular, and how do price, discounts, release timing, and platform support relate to review volume and user ratings?
 
