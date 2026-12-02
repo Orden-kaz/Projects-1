@@ -1,10 +1,10 @@
 # Projects-1
 # Steam Store Data Analysis
 **Course**: SDS 106 · Algorithms & Programming 2 · Spring 2026  
-**Project Type**: Group Project  
+**Project Type**: Group Project:Aigerim Sagymbayeva,Jiaerken Aigeremu,Ayazhan Aitzhanova,Nurzhanat Orden
 **Submission Date**: 26 April 2026  
 **Dataset**: 10,000 scraped Steam games (5,196 valid records after cleaning)
-
+## I took charge of all visualization
 ## 1. Tech Stack
 | Category | Tools / Libraries |
 |----------|-------------------|
