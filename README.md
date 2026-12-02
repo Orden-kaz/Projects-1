@@ -5,6 +5,9 @@
 **Submission Date**: 26 April 2026  
 **Dataset**: 10,000 scraped Steam games (5,196 valid records after cleaning)
 ## I took charge of all visualization
+**Question:**
+ What makes a Steam game popular, and how do price, discounts, release timing, and platform support relate to review volume and user ratings?
+
 ## 1. Tech Stack
 | Category | Tools / Libraries |
 |----------|-------------------|
