@@ -185,4 +185,11 @@ I took charge of all visualization work in this group project, and here is what 
 
 - Align visualization with team needs  
   I adjusted chart content and presentation style according to feedback from teammates who handled data processing and modeling, to make sure visuals accurately reflect the analysis output.
+# Graph
+![Correlation Matrix](correlation_matrix.png)
+![Time Series Analysis](time_series_2015_2026.png)
+![Top 10 Genres](genre_bar_chart.png)
+![Feature Importance](feature_importance.png)
+![Confusion Matrix](confusion_matrix.png)
+
 
