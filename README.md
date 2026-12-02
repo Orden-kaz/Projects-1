@@ -8,7 +8,7 @@
 ## 1. Tech Stack
 | Category | Tools / Libraries |
 |----------|-------------------|
-| Web Scraping | `BeautifulSoup`, `requests` |
+| Web Scraping | `BeautifulSoup`, `requests` | 
 | Data Processing | `pandas`, `numpy` |
 | Visualization | `matplotlib`, `seaborn` |
 | Statistical Analysis | `scipy.stats` |
