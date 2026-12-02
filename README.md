@@ -171,7 +171,3 @@ Action genres dominate the catalog:
 4. **Genre Leaders**: Action (1,847 games) and Indie (2,134 games) dominate the catalog; Sports titles have the highest positive rate (88.1%)
 5. **Cross-Platform Advantage**: Multi-platform games have higher average review counts, indicating more established/popular studios support both Windows and Mac
 
----
-})
-print(summary)
-```
