@@ -171,3 +171,18 @@ Action genres dominate the catalog:
 4. **Genre Leaders**: Action (1,847 games) and Indie (2,134 games) dominate the catalog; Sports titles have the highest positive rate (88.1%)
 5. **Cross-Platform Advantage**: Multi-platform games have higher average review counts, indicating more established/popular studios support both Windows and Mac
 
+## Personal Takeaways
+I took charge of all visualization work in this group project, and here is what I learned:
+
+- From single charts to a complete visual narrative  
+  At first I just made separate graphs, but later I learned to organize them following the project logic — from data cleaning inspection, exploratory analysis, hypothesis testing to model interpretation, forming a coherent story with visuals.
+
+- Mastered practical visualization details  
+  I learned to use log transformation to make skewed data readable, set proper axis ranges, and use color/layout to highlight key information, instead of making overly fancy but useless charts.
+
+- Visualization makes conclusions convincing  
+  I found clear charts greatly improve the readability of analysis results. For example, grouped bar charts with marked values make hypothesis test results intuitive at a glance, much more effective than pure numbers.
+
+- Align visualization with team needs  
+  I adjusted chart content and presentation style according to feedback from teammates who handled data processing and modeling, to make sure visuals accurately reflect the analysis output.
+
